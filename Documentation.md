@@ -7,10 +7,9 @@ To get a quick introduction to this library, checkout out the [README](https://g
 This library currently supports the following chart types:
 
 ### Line Chart
-![Basic Line Chart]([https://github.com/jonboone1/plotlyPowerpoint/tree/master/assets/images/line_chart.jpg])
+[[/images/line_chart.jpg|ALT TEXT]]
 
 ### Bar Chart
-[[https://github.com/jonboone1/plotlyPowerpoint/tree/master/assets/images/line_chart.jpg|alt=octocat]]
 
 ### Facet Line Chart
 
