@@ -1,11 +1,11 @@
 Below is a semi-comprehensive view of the capabilities of plotlyPython. Please comment if you have any questions!
 
-# How to Use
+## How to Use
 
-# Overview of Charts
+## Overview of Charts
 
-# Global Variables to Set for Every Chart
+## Global Variables to Set for Every Chart
 
-# Details for Each Chart 
+## Details for Each Chart 
 
 
