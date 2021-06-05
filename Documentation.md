@@ -7,7 +7,7 @@ To get a quick introduction to this library, checkout out the [README](https://g
 This library currently supports the following chart types:
 
 ### Line Chart
-![Basic Line Chart]([[https://github.com/jonboone1/plotlyPowerpoint/assets/images/line_chart.png|alt=line]])
+![Basic Line Chart]([[https://github.com/jonboone1/plotlyPowerpoint/assets/images/line_chart.jpg|alt=line]])
 
 ### Bar Chart
 
