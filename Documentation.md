@@ -21,13 +21,8 @@ A faceted line chart, based on the "company" dimension
 A faceted bar chart
 [[/images/facet_bar_chart.jpg|ALT TEXT]]
 
-### Line Chart
 
-### Bar Chart
 
-### Facet Line Chart
-
-### Facet Bar Chart
 
 ## Global Variables to Set for Every Chart
 
