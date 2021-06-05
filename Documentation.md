@@ -30,6 +30,4 @@ A faceted bar chart
 
 ## Details for Each Chart 
 
-### anchors-in-markdown
-
 
