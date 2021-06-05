@@ -7,7 +7,6 @@ To get a quick introduction to this library, checkout out the [README](https://g
 This library currently supports the following chart types:
 
 ### Line Chart
-
 A basic line chart
 [[/images/line_chart.jpg|ALT TEXT]]
 
