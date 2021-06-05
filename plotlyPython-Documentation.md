@@ -8,6 +8,15 @@ This library currently supports the following chart types:
 
 ### Line Chart
 
+
+### Bar Chart
+
+### Facet Line Chart
+
+### Facet Bar Chart
+
+### Line Chart
+
 ### Bar Chart
 
 ### Facet Line Chart
